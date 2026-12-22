@@ -1,0 +1,8 @@
+# token logowania spotipy
+.cache*
+# klucze
+.env
+# wynik skryptu
+bpm.csv
+__pycache__/
+.venv/
